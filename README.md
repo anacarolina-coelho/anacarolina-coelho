@@ -1,16 +1,17 @@
-## Hi there 👋
+# Olá! 👋
 
-<!--
-**anacarolina-coelho/anacarolina-coelho** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de Ciência de Dados Aplicada e estou construindo minha jornada na área. Aqui compartilho meus estudos, exercícios e projetos enquanto aprendo.
 
-Here are some ideas to get you started:
+## Atualmente aprendendo
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+- SQL
+- Análise e visualização de dados
+
+## Projetos
+
+Estou começando a organizar meus projetos. Cada repositório terá uma explicação do problema, os dados e sua fonte, as etapas da análise e os principais resultados.
+
+## Minha jornada
+
+Este perfil vai acompanhar minha evolução em Ciência de Dados Aplicada — um passo de cada vez.
